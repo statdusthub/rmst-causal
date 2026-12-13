@@ -186,8 +186,8 @@ source("03_real_data_diagnostics.R")
 
 ## References and background reading
 - Andersen PK, Perme MP (2010). Pseudo-observations in survival analysis. *Statistical Methods in Medical Research*, 19, 71–99.
-- Andersen PK, Syriopoulou E, Parner ET (2017). Causal inference in survival analysis using pseudo-observations. *Statistics in Medicine*, 36, 2669–2682.
-- Choi S, Choi T, Lee HY, Han SW, Bandyopadhyay D (2022). Doubly-robust methods for differences in restricted mean lifetimes using pseudo-observations. *Statistics in Medicine*, 41, 2223–2241.
+- Andersen PK, Syriopoulou E, Parner ET (2017). Causal inference in survival analysis using pseudo-observations. *Statistics in Medicine*, 36(17), 2669–2681. https://doi.org/10.1002/sim.7297
+- Choi S, Choi T, Lee HY, Han SW, Bandyopadhyay D (2022). Doubly-robust methods for differences in restricted mean lifetimes using pseudo-observations. *Pharmaceutical Statistics*, 21(6). https://doi.org/10.1002/pst.2223
 - Funk MJ, Westreich D, Wiesen C, Stürmer T, Brookhart MA, Davidian M (2011). Doubly robust estimation of causal effects. *American Journal of Epidemiology*, 173, 761–767.
 - Efron B (1982). *The Jackknife, the Bootstrap and Other Resampling Plans*. SIAM.
 - Imbens GW, Rubin DB (2015). *Causal Inference for Statistics, Social, and Biomedical Sciences*. Cambridge University Press.
